@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>340</x>
+      <y>140</y>
+      <w>200</w>
+      <h>130</h>
+    </coordinates>
+    <panel_attributes>dosen
+--
+-nama: text
+-alamat: text
+-NIDN: string
+--
++mengajar
++bimbingan
++input_nilai
+--
+Responsibilities
+-- Resp1
+*-- Resp2*</panel_attributes>
+    <additional_attributes/>
+  </element>
+</diagram>
